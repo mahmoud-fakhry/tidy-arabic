@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tidy-arabic"
+version = "0.1.0"
+description = "Small library and CLI for cleaning and normalizing Arabic text."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Mahmoud Fakhry", email = "Prof027@gmail.com" }]
+keywords = ["arabic", "text-cleaning", "normalization", "nlp", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.urls]
+Homepage = "https://github.com/mahmoud-fakhry/tidy-arabic"
+
+[project.scripts]
+tidy-arabic = "tidy_arabic.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tidy_arabic*"]

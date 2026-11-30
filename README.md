@@ -14,7 +14,7 @@ NLP pipelines, databases) see clean, consistent text.
 - Convert Arabic-Indic digits (`٠١٢٣٤٥٦٧٨٩`) to Western digits and back
 - Normalize whitespace runs into single spaces
 - Works as a Python library and as a command line tool
-- No dependencies; Python 3.9+
+- No dependencies; Python 3.10+
 
 ## Installation
 
@@ -67,7 +67,7 @@ pip install pytest
 python -m pytest
 ```
 
-Tests also run in GitHub Actions on every push (Python 3.9-3.12).
+Tests also run in GitHub Actions on every push (Python 3.10-3.13).
 
 ## License
 

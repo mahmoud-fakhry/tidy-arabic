@@ -19,7 +19,7 @@ NLP pipelines, databases) see clean, consistent text.
 ## Installation
 
 ```bash
-pip install git+https://github.com/mahmoud-fakhry/tidy-arabic.git
+pip install tidy-arabic
 ```
 
 Or clone the repo and use it in place: it is a plain package with no dependencies.
